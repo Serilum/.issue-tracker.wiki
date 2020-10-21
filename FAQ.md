@@ -1,4 +1,4 @@
-_Feel free to open an [Issue](https://github.com/ricksouth/serilum-mc-mods/issues) if your question is not in the list and if it's more specific._
+_Feel free to open an [Issue](https://github.com/ricksouth/serilum-mc-mods/issues) if your question is not in the list or if it's more specific._
 
 
 
