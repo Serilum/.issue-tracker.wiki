@@ -10,7 +10,7 @@ _If you're already familiar with the steps, feel free to click [here](https://bi
 
 
 ### These steps provide an easy explanation on how to set up a 24/7 dedicated Minecraft server for you and your community to play on.
-There are many server solutions out there, but I am using BisectHosting as an example. I am partnered with BisectHosting so I'm able to provide you with a 25% off promo code for your first purchase. As a disclaimer, I do get some commission when you use the promotion code. Thank you for reading and I hope it's of some value!
+There are many server solutions out there, but I am using Bisect Hosting as an example. Because of a partnership with them I'm able to provide you with a 25% off promo code for your first purchase. As a disclaimer, I do get some commission when you use the promotion code. Thank you for reading and I hope it's of some value!
 
 ## The Steps:
 
