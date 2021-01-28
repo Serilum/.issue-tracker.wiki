@@ -85,3 +85,6 @@ There are many server solutions out there, but I am using BisectHosting as an ex
 18. Here you can configure your server and see its information. Happy gaming!
 
 ![r_server_information](https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/Wiki/r_server_information.jpg)
+
+## That's it!
+Feel free to open an [issue](https://github.com/ricksouth/serilum-mc-mods/issues/new/choose) if something's not working as intended or if you've got a question. Thank you for reading.
