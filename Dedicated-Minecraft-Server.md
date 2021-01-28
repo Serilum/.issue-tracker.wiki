@@ -1,1 +1,1 @@
-..
+![BisectHostingBanner](https://github.com/ricksouth/serilum-mc-mods/raw/master/description/bisecthosting_banner0.png)
