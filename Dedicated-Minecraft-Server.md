@@ -1,6 +1,6 @@
 [![BisectHostingBanner](https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/bisecthosting_banner0.png)](https://bisecthosting.com/serilum)
 
-**Use promo code SERILUM for 25% off your first purchase.**\
+**Head over to https://bisecthosting.com/serilum and use promo code SERILUM for 25% off your first purchase.**\
 _If you're already familiar with the steps, feel free to click [here](https://bisecthosting.com/serilum) to order a server and skip them._
 
 
