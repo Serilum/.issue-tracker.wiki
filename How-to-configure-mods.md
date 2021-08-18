@@ -1,5 +1,9 @@
-## How to configure mods
+<p align="center">
+  <b>If you'd like to support what I do, and get a dedicated Minecraft server in the process. Check out BisectHosting!</b>
+  <a href="#"><img alt="curseforge" src="https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/promo0.jpg"</a>
+</p>
 
+# How to configure mods
 This page exists to help you figure out how to configure mods. Starting from Forge 1.13, the in-game config editor is not available anymore. Config files are still there, but you have to open them from outside the game. The next 14 steps will show you how to find the config files.
 
 It starts with the game opened. Make sure you've installed Forge with the mods you want to configure and launch the game at least once.
