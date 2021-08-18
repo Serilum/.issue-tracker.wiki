@@ -1,6 +1,6 @@
 <p align="center">
   <b>If you'd like to support what I do, and get a dedicated Minecraft server in the process. Check out BisectHosting!</b>
-  <a href="#"><img alt="curseforge" src="https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/promo0.jpg"</a>
+  <a href="https://www.bisecthosting.com/serilum"><img alt="curseforge" src="https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/promo0.jpg"</a>
 </p>
 
 # How to configure mods
