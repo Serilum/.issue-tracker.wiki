@@ -3,7 +3,10 @@ Welcome to the wiki for Serilum's mods on CurseForge! Here you'll find some usef
 **Frequently Asked Questions:**\
 [FAQ](https://github.com/ricksouth/serilum-mc-mods/wiki/FAQ)
 
-**How to configure (most) Minecraft mods:**\
+**How to configure (most) **Forge** Minecraft mods:**\
+[How To Configure Mods](https://github.com/ricksouth/serilum-mc-mods/wiki/How-To-Configure-mods)
+
+**How to configure (most) **Fabric** Minecraft mods:**\
 [How To Configure Mods](https://github.com/ricksouth/serilum-mc-mods/wiki/How-To-Configure-mods)
 
 **How to set up a dedicated (modded) Minecraft server:**\
