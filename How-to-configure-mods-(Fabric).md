@@ -10,6 +10,7 @@ It starts with the game opened. Make sure you've installed Fabric with the mods 
 
 The images are from Windows, but it's similar on Mac/Linux. If you need more help feel free to open an [Issue](https://github.com/ricksouth/serilum-mc-mods/issues/new/choose) with a question.
 
+.
 
 
 1: There are a few ways to get to the config folder. One way is from the in-game main menu. Click on **Options** at the bottom.
