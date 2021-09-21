@@ -3,7 +3,7 @@
   <a href="https://www.bisecthosting.com/serilum"><img alt="curseforge" src="https://github.com/ricksouth/serilum-mc-mods/raw/master/description/BisectHosting/promo0.jpg"</a>
 </p>
 
-# How to configure mods
+# How to configure mods for Fabric
 This page exists to help you figure out how to configure mods. The next 15 steps will show you how to find and edit the config files.
 
 It starts with the game opened. Make sure you've installed Fabric with the mods you want to configure and launch the game at least once.
