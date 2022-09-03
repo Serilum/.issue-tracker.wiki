@@ -13,6 +13,11 @@ _Feel free to open an [Issue](https://github.com/ricksouth/serilum-mc-mods/issue
     - Please only distribute my mods via these official download links, as an added bonus you'll always have the latest version available.
 &nbsp;\
 &nbsp;
+  - **Why is the bug fix taking so long?**
+    - It's just me creating and updating these mods. A single Dutch man. Mod development isn't just uploading mods. It's managing incoming messages, website development, curseforge/modrinth profile management and lots more. Sometimes I try to fix something and it won't work, even though I've spent hours on it.
+    - And there's also the case that there's just a lot to do. I'm striving for a healthy work-life balance. This means that sometimes, updates take a little longer.
+&nbsp;\
+&nbsp;
   - **You just released a mod update, can you release it for an older version too?**
     - I try to keep 2-3 versions active during development. This usually means the latest two and an often used version before that. When a new subversion of a major version is released, development moves to that new subversion.
     - Each extra version would mean one extra for Forge, and one for Fabric. I'd also have to upload 4 extra files, 2 for each CurseForge and Modrinth.
