@@ -1,5 +1,6 @@
-_Feel free to open an [Issue](https://github.com/ricksouth/serilum-mc-mods/issues) if your question is not in the list or if it's more specific._
-&nbsp;\
+![Frequently Asked Questions](https://cdn.serilum.com/description/nameplate/frequently-asked-questions.svg)
+
+### Feel free to open an [Issue](https://github.com/Serilum/.issue-tracker/issues/new/choose) if your question is not in the list or if it's more specific.
 &nbsp;
   - **Where can I download your mods?**
     - My mods are available on CurseForge and Modrinth.
